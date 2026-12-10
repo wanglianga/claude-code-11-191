@@ -1,0 +1,32 @@
+{
+  "oldSampleHost": "http://127.0.0.1:8765/?key=A19",
+  "oldSampleServer": ".fixture/sample_host.py（托管附件旧版 release/，geometry.svg 额外 sleep 220ms）",
+  "conditions": {
+    "browser": "Playwright Chromium 1255（空缓存全新 Context）",
+    "throttle": { "downloadThroughputBytesPerSecond": 625000, "linkMbps": 5, "latencyMs": 100 },
+    "initLocalStorage": {
+      "practice-draft:A19": "甲册A19迟到草稿-串题铁证",
+      "practice-draft:B19": "乙册B19自己的草稿"
+    },
+    "steps": [
+      "打开 ?key=A19，等待 #heading 出现“甲册第 19 题”（此时旧版 #answer 仍 disabled，正 await 1.08MB geometry.svg）",
+      "立即点击目录按钮 #B19 切到乙册同号文字题",
+      "不输入，等待 6 秒让被 route 延迟 3s 的 geometry.svg 与旧版续体全部执行"
+    ]
+  },
+  "observedFinalState": {
+    "heading": "乙册第 19 题 · 版 1",
+    "prompt": "写出一个与给定条件相符的比例，并解释理由。",
+    "answerValueInBox": "甲册A19迟到草稿-串题铁证",
+    "answerDisabled": false,
+    "message": "草稿已恢复",
+    "diagramHidden": false,
+    "diagramImgAlt": "第 19 题的参考线和曲线图",
+    "localStorageDraftB19": "乙册B19自己的草稿"
+  },
+  "defectInterpretation": [
+    "旧版 open() 对任意题目都硬编码 await fetchDiagram('geometry.svg')，B19 文字题的答案框也被 1.08MB 题图下载阻塞（实测约 3.2s 才 enabled），对应题述‘题干已经读得见，答案框却还不能操作’。",
+    "A19 续体在 image.decode() 之后没有 generation 代际校验，恢复草稿使用闭包参数 next='A19' 写共享 #answer，而保存时用模块级可变 key='B19'，造成‘晚显示的草稿填进眼前同号题’，且随后输入会把 A19 文本以 B19 键落库。",
+    "截图证据：reports/screenshots/baseline-old-race3-bug.png（标题/题干为乙册 B19，答案框与题图却是甲册 A19）。"
+  ]
+}

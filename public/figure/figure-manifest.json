@@ -1,0 +1,86 @@
+{
+  "generatedBy": "scripts/build-figure-layers.mjs",
+  "canonicalFullFigure": {
+    "file": "lessons/geometry.svg",
+    "url": "lessons/geometry.svg",
+    "bytes": 1084162,
+    "sha256": "7b5971355f9ece28bdea37a78dc424327b79d8bc3e553376b7dc442783b14c77",
+    "note": "题目公开样本原图，两条参考线线型（#16516c、stroke-width 4、实线）的权威来源"
+  },
+  "budget": {
+    "rule": "首次只到达参考线①时，题图资料 <= 完整清晰题图的 2/3",
+    "ratio": 0.6666666666666666,
+    "maxBytes": 722774,
+    "firstLineStageBytes": 565475,
+    "firstLineStageRatio": 0.5216,
+    "pass": true
+  },
+  "focus": {
+    "1": {
+      "label": "参考线①（上升 /）",
+      "lineD": "M32 380 L520 58",
+      "window": [
+        300,
+        0,
+        260,
+        200
+      ]
+    },
+    "2": {
+      "label": "参考线②（下降 \\）",
+      "lineD": "M32 58 L520 380",
+      "window": [
+        0,
+        0,
+        260,
+        200
+      ]
+    }
+  },
+  "layers": [
+    {
+      "id": "a19-overview",
+      "file": "figure/a19-overview.svg",
+      "url": "figure/a19-overview.svg",
+      "role": "overview",
+      "bytes": 132532,
+      "window": [
+        0,
+        0,
+        560,
+        410
+      ],
+      "label": "甲册 A19 全图概览（抽稀波线 + 两条参考线）"
+    },
+    {
+      "id": "a19-line-1",
+      "file": "figure/a19-line-1.svg",
+      "url": "figure/a19-line-1.svg",
+      "role": "line-detail",
+      "line": 1,
+      "bytes": 432943,
+      "window": [
+        300,
+        0,
+        260,
+        200
+      ],
+      "label": "参考线①（上升 /）"
+    },
+    {
+      "id": "a19-line-2",
+      "file": "figure/a19-line-2.svg",
+      "url": "figure/a19-line-2.svg",
+      "role": "line-detail",
+      "line": 2,
+      "bytes": 398427,
+      "window": [
+        0,
+        0,
+        260,
+        200
+      ],
+      "label": "参考线②（下降 \\）"
+    }
+  ]
+}

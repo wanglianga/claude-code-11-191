@@ -1,0 +1,17 @@
+services:
+  workbook:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: tablet-math-workbook:1.0.0
+    container_name: tablet-math-workbook
+    # 只绑定本机回环；如需局域网平板访问，改为 "8080:8080" 或部署到反向代理后
+    ports:
+      - "127.0.0.1:8080:8080"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s

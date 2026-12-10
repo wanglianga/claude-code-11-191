@@ -1,0 +1,23 @@
+:root { font:16px system-ui,sans-serif; color:#202c37; background:#f0f3f1; }
+* { box-sizing:border-box; }
+body { margin:0; }
+main { max-width:780px; margin:auto; padding:clamp(12px,3vw,24px); }
+h1 { margin:3px 0 14px; font-size:26px; }
+header p { font-size:.85rem; margin:0; color:#456859; }
+button,textarea { font:inherit; }
+button { min-height:36px; margin:2px; padding:4px 10px; border:1px solid #a5b4bd; border-radius:5px; background:white; color:inherit; }
+button:enabled { cursor:pointer; }
+button:focus-visible, a:focus-visible, textarea:focus-visible { outline:2px solid #005ab2; }
+nav { display:flex; flex-wrap:wrap; gap:4px; margin-bottom:10px; }
+section { background:white; border:1px solid #d1dcdd; padding:12px; border-radius:5px; }
+#heading, #clock { display:inline-block; padding:4px; font-weight:600; }
+textarea { display:block; resize:vertical; width:100%; margin-top:6px; }
+img,svg,canvas { max-width:100%; height:auto; }
+canvas { touch-action:none; display:block; }
+#formula { font-size:23px; padding:8px 0; }
+#formula.big { font-size:38px; }
+#formula math { white-space:nowrap; }
+#geometry,#mathematics { margin:5px 0; }
+#hint-text { white-space:pre-wrap; }
+[data-scenario="2"] #exercise { min-height:380px; }
+[data-scenario="2"] #diagram { max-width:460px; }

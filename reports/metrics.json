@@ -1,0 +1,433 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-10T18:34:03.601Z",
+    "base": "http://127.0.0.1:8770",
+    "throttle": {
+      "offline": false,
+      "latency": 100,
+      "downloadThroughput": 625000,
+      "uploadThroughput": 625000,
+      "downlinkMbps": 5,
+      "rttMs": 100
+    },
+    "chromium": "/home/node/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome",
+    "fullFigureBytes": 1084162,
+    "budget2of3Bytes": 722774
+  },
+  "runs": {
+    "r1_text_only": {
+      "firstSaveMs": 764,
+      "answerReadyMs": 686,
+      "geometryRequests": 0,
+      "figureBytes": 0,
+      "screen": {
+        "heading": "乙册第 19 题",
+        "prompt": "写出一个与给定条件相符的比例，并解释理由。",
+        "answer": "流程一·只答文字题：3∶5 = 6∶10，两个比的比值都是 3/5，前后项单位一致。",
+        "answerDisabled": false,
+        "message": "草稿已自动保存 · B19 · 18:34:05",
+        "figureViewer": false
+      },
+      "storage": {
+        "draftB19": "流程一·只答文字题：3∶5 = 6∶10，两个比的比值都是 3/5，前后项单位一致。"
+      },
+      "afterSubmit": {
+        "message": "已交答案 · B19（署名：本机学生）· 可在下方“已交答案核对”中查看",
+        "reviewHasB19": true,
+        "mirror": "B19 | 流程一·只答文字题：3∶5 = 6∶10，两个比的比值都是 3/5，前后项单位一致。"
+      },
+      "screenshot": "reports/screenshots/r1-01-b19-written.png"
+    },
+    "r0_control": {
+      "firstSaveMs": 1038,
+      "saveMarks": [
+        1038,
+        2696,
+        4340
+      ],
+      "idleDeltas": [
+        {
+          "write": 1,
+          "idleWireDelta": 0
+        },
+        {
+          "write": 2,
+          "idleWireDelta": 0
+        },
+        {
+          "write": 3,
+          "idleWireDelta": 0
+        }
+      ],
+      "restoredOk": true,
+      "screenshot": "reports/screenshots/r0-01-control-three-writes.png"
+    },
+    "r2_catalog_geometry": {
+      "b19FirstSaveMs": 1082,
+      "a19": {
+        "navClickMark": 1329,
+        "answerReadyDeltaMs": 8,
+        "figureDiscernibleDeltaMs": 355,
+        "wallMs": 423,
+        "answerDisabled": false
+      },
+      "line1": {
+        "clearMs": 839,
+        "probe": {
+          "ok": true,
+          "darkPixels": 6430,
+          "slope": -0.659,
+          "orientation": "slash",
+          "expected": "slash",
+          "pass": true
+        },
+        "bytes": 432943,
+        "overviewBytes": 132532,
+        "stageTotal": 565475,
+        "ratio": 0.5216,
+        "budget": 722774
+      },
+      "line2": {
+        "clearMs": 765,
+        "wallMs": 1356,
+        "probe": {
+          "ok": true,
+          "darkPixels": 6417,
+          "slope": 0.659,
+          "orientation": "backslash",
+          "expected": "backslash",
+          "pass": true
+        },
+        "bytes": 398427,
+        "addedBytes": 398427
+      },
+      "revisitLine1": {
+        "wireDelta": 0,
+        "reqDelta": 0,
+        "cachedMarks": 1
+      },
+      "drafts": {
+        "b19Restored": true,
+        "a19Restored": true
+      },
+      "screenshots": [
+        "r2-02-a19-overview.png",
+        "r2-03-line1.png",
+        "r2-04-line2.png",
+        "r2-05-revisit-line1.png",
+        "r2-07-review-both-submitted.png"
+      ],
+      "network": [
+        {
+          "url": "/",
+          "status": 200,
+          "wire": 671,
+          "fromCache": false,
+          "failed": null
+        },
+        {
+          "url": "/assets/index-Bya60N7l.js",
+          "status": 200,
+          "wire": 215711,
+          "fromCache": false,
+          "failed": null
+        },
+        {
+          "url": "/assets/index-DToHko9H.css",
+          "status": 200,
+          "wire": 14147,
+          "fromCache": false,
+          "failed": null
+        },
+        {
+          "url": "/lessons/B19.json",
+          "status": 200,
+          "wire": 119,
+          "fromCache": false,
+          "failed": null
+        },
+        {
+          "url": "/figure/a19-overview.svg",
+          "status": 200,
+          "wire": 132532,
+          "fromCache": false,
+          "failed": null
+        },
+        {
+          "url": "/lessons/A19.json",
+          "status": 200,
+          "wire": 131,
+          "fromCache": false,
+          "failed": null
+        },
+        {
+          "url": "/figure/a19-line-1.svg",
+          "status": 200,
+          "wire": 432943,
+          "fromCache": false,
+          "failed": null
+        },
+        {
+          "url": "/figure/a19-line-2.svg",
+          "status": 200,
+          "wire": 398427,
+          "fromCache": false,
+          "failed": null
+        },
+        {
+          "url": "/lessons/B19.json",
+          "status": 200,
+          "wire": 119,
+          "fromCache": true,
+          "failed": null
+        },
+        {
+          "url": "/lessons/A19.json",
+          "status": 200,
+          "wire": 131,
+          "fromCache": true,
+          "failed": null
+        }
+      ]
+    },
+    "r3_race_loading": {
+      "loadingStateAtSwitch": "loading",
+      "onB19": {
+        "heading": "乙册第 19 题",
+        "answer": "加载中返回乙册后新输入：这份草稿必须归属 B19",
+        "answerDisabled": false,
+        "message": "草稿已自动保存 · B19 · 18:34:26",
+        "figureViewer": false,
+        "diagramImg": false
+      },
+      "storage": {
+        "draftB19": "加载中返回乙册后新输入：这份草稿必须归属 B19",
+        "draftA19": "甲册A19预置草稿-串题检测-绝不能出现在乙册"
+      },
+      "a19Restored": true,
+      "screenshots": [
+        "r3_race_loading-01-a19-loading.png",
+        "r3_race_loading-02-b19-after-return.png",
+        "r3_race_loading-03-a19-settled.png"
+      ]
+    },
+    "r4_race_natural": {
+      "loadingStateAtSwitch": "loading",
+      "onB19": {
+        "heading": "乙册第 19 题",
+        "answer": "加载中返回乙册后新输入：这份草稿必须归属 B19",
+        "answerDisabled": false,
+        "message": "草稿已自动保存 · B19 · 18:34:31",
+        "figureViewer": false,
+        "diagramImg": false
+      },
+      "storage": {
+        "draftB19": "加载中返回乙册后新输入：这份草稿必须归属 B19",
+        "draftA19": "甲册A19预置草稿-串题检测-绝不能出现在乙册"
+      },
+      "a19Restored": true,
+      "screenshots": [
+        "r4_race_natural-01-a19-loading.png",
+        "r4_race_natural-02-b19-after-return.png",
+        "r4_race_natural-03-a19-settled.png"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "R1 打开到第一笔草稿实际保存 ≤1500ms",
+      "pass": true,
+      "detail": "{\"firstSaveMs\":764,\"answerReadyMs\":686,\"wallFillMs\":3566}"
+    },
+    {
+      "name": "R1 文字题答案框未被禁用",
+      "pass": true,
+      "detail": "{\"heading\":\"乙册第 19 题\",\"prompt\":\"写出一个与给定条件相符的比例，并解释理由。\",\"answer\":\"流程一·只答文字题：3∶5 = 6∶10，两个比的比值都是 3/5，前后项单位一致。\",\"answerDisabled\":false,\"message\":\"草稿已自动保存 · B19 · 18:34:05\",\"figureViewer\":false}"
+    },
+    {
+      "name": "R1 首写前/全程几何题图未发起任何下载",
+      "pass": true,
+      "detail": "{\"geometryRequests\":0,\"idleFigureBytes\":0}"
+    },
+    {
+      "name": "R1 画面确为乙册第19题文字题且无题图查看器",
+      "pass": true,
+      "detail": "{\"heading\":\"乙册第 19 题\",\"prompt\":\"写出一个与给定条件相符的比例，并解释理由。\",\"answer\":\"流程一·只答文字题：3∶5 = 6∶10，两个比的比值都是 3/5，前后项单位一致。\",\"answerDisabled\":false,\"message\":\"草稿已自动保存 · B19 · 18:34:05\",\"figureViewer\":false}"
+    },
+    {
+      "name": "R1 草稿写入 B19 专属键且内容一致",
+      "pass": true,
+      "detail": "{\"draftB19\":\"流程一·只答文字题：3∶5 = 6∶10，两个比的比值都是 3/5，前后项单位一致。\"}"
+    },
+    {
+      "name": "R1 提交后镜像键与核对面板可见",
+      "pass": true,
+      "detail": "{\"message\":\"已交答案 · B19（署名：本机学生）· 可在下方“已交答案核对”中查看\",\"reviewHasB19\":true,\"mirror\":\"B19 | 流程一·只答文字题：3∶5 = 6∶10，两个比的比值都是 3/5，前后项单位一致。\"}"
+    },
+    {
+      "name": "R0 三次写入均产生保存标记且时间递增",
+      "pass": true,
+      "detail": "[1038,2696,4340]"
+    },
+    {
+      "name": "R0 三次写入后 localStorage 为第三次内容",
+      "pass": true,
+      "detail": "{\"tail\":\" 4∶6 = 6∶9，比值都是 2/3。\"}"
+    },
+    {
+      "name": "R0 每次首写后的空闲传输为 0 字节（无轮询/无预取）",
+      "pass": true,
+      "detail": "[{\"write\":1,\"idleWireDelta\":0},{\"write\":2,\"idleWireDelta\":0},{\"write\":3,\"idleWireDelta\":0}]"
+    },
+    {
+      "name": "R0 刷新后草稿恢复为第三次内容",
+      "pass": true,
+      "detail": "{\"restoredTail\":\" 4∶6 = 6∶9，比值都是 2/3。\"}"
+    },
+    {
+      "name": "R0 对照轮同样零几何题图请求",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R2 目录阶段只在 B19 文字题：零题图分层请求",
+      "pass": true,
+      "detail": "{\"figureReqs\":0}"
+    },
+    {
+      "name": "R2 点选 A19 后答案框可写（无 disabled）",
+      "pass": true,
+      "detail": "{\"a19WritableDeltaMs\":8,\"wallMs\":423}"
+    },
+    {
+      "name": "R2 选择几何题→题图可辨 ≤3000ms",
+      "pass": true,
+      "detail": "{\"discernibleDeltaMs\":355,\"baseBytes\":132532}"
+    },
+    {
+      "name": "R2 题图分层仅在进入 A19 后请求",
+      "pass": true,
+      "detail": "{\"figureReqs\":1}"
+    },
+    {
+      "name": "R2 首处参考线①像素朝向为 /（slash）",
+      "pass": true,
+      "detail": "{\"ok\":true,\"darkPixels\":6430,\"slope\":-0.659,\"orientation\":\"slash\",\"expected\":\"slash\",\"pass\":true}"
+    },
+    {
+      "name": "R2 首次到达线①累计题图资料 ≤ 完整清晰原图 2/3",
+      "pass": true,
+      "detail": "{\"stageAtLine1Bytes\":565475,\"budget\":722774,\"ratio\":0.5216,\"overviewBytes\":132532,\"line1Bytes\":432943}"
+    },
+    {
+      "name": "R2 远处第二条参考线②像素朝向为 \\（backslash）",
+      "pass": true,
+      "detail": "{\"ok\":true,\"darkPixels\":6417,\"slope\":0.659,\"orientation\":\"backslash\",\"expected\":\"backslash\",\"pass\":true}"
+    },
+    {
+      "name": "R2 跳到线②新增资料量为 line-2 分层且 >0",
+      "pass": true,
+      "detail": "{\"addedBytes\":398427,\"clearDeltaMs\":765,\"wallMs\":1356}"
+    },
+    {
+      "name": "R2 回看线①不重复传输（0 新增字节、0 新请求、命中内存缓存标记）",
+      "pass": true,
+      "detail": "{\"wireDelta\":0,\"reqDelta\":0,\"cachedMarks\":1}"
+    },
+    {
+      "name": "R2 从几何切回 B19 恢复的是先写的文字草稿（归属正确）",
+      "pass": true,
+      "detail": "{\"valueTail\":\" 4，写成 2∶4 = 1∶2，比值是 1/2。\"}"
+    },
+    {
+      "name": "R2 A19 草稿独立保留且未被 B19 覆盖",
+      "pass": true,
+      "detail": "{\"a19Tail\":\"；①／与②＼都是深青实线、线宽一致，需分别辨认。\"}"
+    },
+    {
+      "name": "R2 再进 A19 恢复几何草稿",
+      "pass": true,
+      "detail": "{\"tail\":\"；①／与②＼都是深青实线、线宽一致，需分别辨认。\"}"
+    },
+    {
+      "name": "R2 核对面板含 B19 已交答案与署名",
+      "pass": true,
+      "detail": "{\"student\":\"{\\\"id\\\":\\\"student01\\\",\\\"name\\\":\\\"林小甲\\\",\\\"device\\\":\\\"平板 01\\\"}\"}"
+    },
+    {
+      "name": "R2 核对面板含 A19 已交几何答案与署名",
+      "pass": true,
+      "detail": "{\"mirrorA19\":\"A19 | 甲册几何作答：点 P 是两条参考线的交点（约图中中央 276,219\"}"
+    },
+    {
+      "name": "r3_race_loading 返回后画面是乙册文字题且无几何题图",
+      "pass": true,
+      "detail": "{\"heading\":\"乙册第 19 题\",\"answer\":\"加载中返回乙册后新输入：这份草稿必须归属 B19\",\"answerDisabled\":false,\"message\":\"草稿已自动保存 · B19 · 18:34:26\",\"figureViewer\":false,\"diagramImg\":false}"
+    },
+    {
+      "name": "r3_race_loading 答案框内容是 B19 新输入，未被 A19 迟到草稿填入",
+      "pass": true,
+      "detail": "{\"answer\":\"加载中返回乙册后新输入：这份草稿必须归属 B19\"}"
+    },
+    {
+      "name": "r3_race_loading localStorage B19=新草稿、A19 预置草稿原样未被串改",
+      "pass": true,
+      "detail": "{\"draftB19\":\"加载中返回乙册后新输入：这份草稿必须归属 B19\",\"draftA19\":\"甲册A19预置草稿-串题检测-绝不能出现在乙册\"}"
+    },
+    {
+      "name": "r3_race_loading B19 答案框始终可写",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "r3_race_loading 再回 A19 恢复的是 A19 自己的预置草稿",
+      "pass": true,
+      "detail": "{\"value\":\"甲册A19预置草稿-串题检测-绝不能出现在乙册\"}"
+    },
+    {
+      "name": "r3_race_loading 再回 A19 题图分层正常渲染",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "r3_race_loading 全部 settle 后 B19 草稿仍归属 B19",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "r4_race_natural 返回后画面是乙册文字题且无几何题图",
+      "pass": true,
+      "detail": "{\"heading\":\"乙册第 19 题\",\"answer\":\"加载中返回乙册后新输入：这份草稿必须归属 B19\",\"answerDisabled\":false,\"message\":\"草稿已自动保存 · B19 · 18:34:31\",\"figureViewer\":false,\"diagramImg\":false}"
+    },
+    {
+      "name": "r4_race_natural 答案框内容是 B19 新输入，未被 A19 迟到草稿填入",
+      "pass": true,
+      "detail": "{\"answer\":\"加载中返回乙册后新输入：这份草稿必须归属 B19\"}"
+    },
+    {
+      "name": "r4_race_natural localStorage B19=新草稿、A19 预置草稿原样未被串改",
+      "pass": true,
+      "detail": "{\"draftB19\":\"加载中返回乙册后新输入：这份草稿必须归属 B19\",\"draftA19\":\"甲册A19预置草稿-串题检测-绝不能出现在乙册\"}"
+    },
+    {
+      "name": "r4_race_natural B19 答案框始终可写",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "r4_race_natural 再回 A19 恢复的是 A19 自己的预置草稿",
+      "pass": true,
+      "detail": "{\"value\":\"甲册A19预置草稿-串题检测-绝不能出现在乙册\"}"
+    },
+    {
+      "name": "r4_race_natural 再回 A19 题图分层正常渲染",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "r4_race_natural 全部 settle 后 B19 草稿仍归属 B19",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

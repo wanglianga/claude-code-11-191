@@ -1,0 +1,29 @@
+{
+  "name": "tablet-math-workbook",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "平板数学练习册（React + TypeScript + Vite 静态发布版）：分册题号入口、按题隔离草稿、几何参考线分层按需加载与验收测量",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "figures": "node scripts/build-figure-layers.mjs",
+    "prebuild": "node scripts/build-figure-layers.mjs",
+    "build": "tsc --noEmit && vite build --base ./",
+    "preview": "vite preview --host 127.0.0.1",
+    "serve": "node scripts/serve-dist.mjs",
+    "verify": "node scripts/verify-e2e.mjs",
+    "acceptance": "npm run build && npm run verify"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.12",
+    "@types/react-dom": "19.1.9",
+    "@vitejs/plugin-react": "4.4.1",
+    "playwright": "1.65.1",
+    "typescript": "5.9.2",
+    "vite": "6.3.5"
+  }
+}
